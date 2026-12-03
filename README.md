@@ -18,11 +18,6 @@ player performance and historical match trends.
 - Toss decisions and match outcomes
 - Interactive season-wise filtering
 
-## Dashboard 1
-![Dashboard 1](Dashboard_1.png)
-
-## Dashboard 2
-![Dashboard 2](Dashboard_2.png)
 
 ## Author
 Aditya Sharma
